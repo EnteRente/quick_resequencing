@@ -1,4 +1,4 @@
-# quick_resequencing
+# QUIC(k) Re-sequencing
 
 Benchmarks receive-side resequencing data structures \& algorithms adapted from
 [QUIC](https://www.rfc-editor.org/rfc/rfc9000.html) implementations and the
@@ -49,6 +49,11 @@ The **box plots** show time spent per packet for each burst.
 | [quic-go](https://github.com/quic-go/quic-go) | v0.59.0 | `quic-go` |
 | [AWS s2n-quic](https://github.com/aws/s2n-quic) | v1.77.0 | `s2n-quic` |
 | [LiteSpeed LSQUIC](https://github.com/litespeedtech/lsquic) | v4.7.0 | `lsquic` |
+
+> [!NOTE]
+> The current version of quic-go is outdated -> the maintainers swapped data structures (linkedlist to set) and added shortcut
+> optimizations. Adapting the old version and adding it to the benchmark suite is recommended.
+
 
 Experiments use the local Rust adaptations; All implementations run by default. **LSQUIC is currently excluded from timing plots**.
 
