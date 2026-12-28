@@ -51,8 +51,10 @@ The **box plots** show time spent per packet for each burst.
 | [LiteSpeed LSQUIC](https://github.com/litespeedtech/lsquic) | v4.7.0 | `lsquic` |
 
 > [!NOTE]
-> The current version of quic-go is outdated -> the maintainers swapped data structures (linkedlist to set) and added shortcut
-> optimizations. Adapting the old version and adding it to the benchmark suite is recommended.
+> The current version of **quic-go** is outdated -> the maintainers **swapped data structures** (linkedlist to set) and added **shortcut**
+> **optimizations**. Adapting the old version and adding it to the benchmark suite is recommended.
+>
+> Same goes for **s2n-quic** -> the data structure got adapted by adding a new threshold for adding an additional search strategy (i.e. **binary search**).
 
 
 Experiments use the local Rust adaptations; All implementations run by default. **LSQUIC is currently excluded from timing plots**.
